@@ -56,8 +56,8 @@ def on_tao():
     st.header("🇩🇪" + " Ich bin Tao")
     st.header("🇷🇺" + " Я есть Тао")
 
-with st.sidebar:
-    streamlit_image_coordinates(source="images/TaoChina.png", on_click=on_tao)    
+#with st.sidebar:
+    #streamlit_image_coordinates(source="images/TaoChina.png", on_click=on_tao)    
 
 FIGPNGDIR = "images/"
 
