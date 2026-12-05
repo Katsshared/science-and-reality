@@ -1,0 +1,123 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-16 14:46+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "I am Tao"
+msgstr "I am Tao"
+
+msgid "Library"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Involution"
+msgstr ""
+
+msgid "Evolution"
+msgstr ""
+
+msgid "Path"
+msgstr ""
+
+msgid "Science and Reality"
+msgstr ""
+
+msgid "Cavendish-Experiment"
+msgstr ""
+
+msgid "Earth"
+msgstr ""
+
+msgid "PQRST"
+msgstr ""
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Contact Form"
+msgstr "Contact Form"
+
+msgid "Email Form"
+msgstr "Email Form"
+
+msgid "Subject"
+msgstr "Subject"
+
+msgid "Please enter subject of your mail"
+msgstr "Please enter subject of your mail"
+
+msgid "Full Name"
+msgstr "Full Name"
+
+msgid "Please enter your full name"
+msgstr "Please enter your full name"
+
+msgid "Email Address"
+msgstr "Email Address"
+
+msgid "Please enter your email address"
+msgstr "Please enter your email address"
+
+msgid "Email Text"
+msgstr "Email Text"
+
+msgid "Please enter your text here"
+msgstr "Please enter your text here"
+
+msgid "Attachment"
+msgstr "Attachment"
+
+msgid "Send"
+msgstr "Send"
+
+msgid "Email sent successfully!"
+msgstr "Email sent successfully!"
+
+msgid "age"
+msgstr ""
+
+msgid "sex"
+msgstr ""
+
+msgid "female"
+msgstr ""
+
+msgid "male"
+msgstr ""
+
+msgid "ECG"
+msgstr ""
+
+msgid "date"
+msgstr ""
+
+msgid "Reason for admission"
+msgstr ""
+
+msgid "Myocardial infarction"
+msgstr ""
+
+msgid "Healthy control"
+msgstr ""
+
+msgid "Hypertrophy"
+msgstr ""
+
+
+
